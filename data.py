@@ -27,7 +27,7 @@ research = [
       including the effect of chemical processes and the implications for the stream self-intersection.
       In [3], we use analytic arguments and numerical experiments to highlight a numerical challenge in 3D TDE simulations;
       namely, that the converging in-plane velocity field in the post-nozzle region produces anomalous dissipation.
-      In [4], I develop a two-stage model for circularization in which the system transitions from a limit cycle of strong self-intersections
+      In [4], I develop a model for circularization in which the system transitions from a limit cycle of strong self-intersections
       to a continuous stream mixing and entrainment by an envelope formed from earlier fallback.
       """
     ]
@@ -130,7 +130,7 @@ publications = [
       "year": 2026,
       "authors": "Z. L. Andalman & E. Quataert",
       "authors_long": "Z. L. Andalman & E. Quataert",
-      "title": "Limit Cycle and Stream Destruction: A Two-Stage Model for Circularization in Tidal Disruption Events",
+      "title": "Limit Cycle and Stream Destruction Model for Circularization in Tidal Disruption Events",
       "tags": ["firstauthor", "tdes"],
       "journal": "in prep",
       "link": None,
