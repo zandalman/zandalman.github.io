@@ -2,33 +2,33 @@ research = [
   {
     "id": "tde",
     "name": "Tidal Disruption Events",
-    "pub_ids": ["Andalman+2022", "Andalman+2026a", "Nixon+2026", "Andalman+2026c"],
-    "pub_text": ["Andalman+2022, MNRAS", "Andalman+2026a, OJAp", "Nixon+2026, preprint", "Andalman+2026c, in prep"],
+    "pub_ids": ["Andalman+2022", "Andalman+2026a", "Nixon+2026", "Andalman&Quataert2026"],
+    "pub_text": ["Andalman+2022, MNRAS", "Andalman+2026a, OJAp", "Nixon+2026, ApJ", "Andalman & Quataert 2026, preprint"],
     "image": "tde.png",
     "text": [
       r"""
-      When a star passes within the Roche limit of a SMBH, it is pulled apart by the BH's tidal field in a tidal disruption event (TDE). 
+      When a star makes a close pass by a supermassive black hole (SMBH), it is pulled apart by the SMBH's tidal field in a tidal disruption event (TDE). 
       These rare events are unique astrophysical probes of quiescent SMBHs, accretion physics, and the dynamics of the galactic center. 
       The Vera C. Rubin Observatory's Legacy Survey of Space and Time (LSST) promises to dramatically increase the observed TDE rate, making this an exciting time for TDE modeling.
       """,
       r"""
-      I use numerical simulations and (semi-)analytics to study the physics behind TDE emission.
-      Ultimately, TDE emission is powered by the circularization and accretion of bound stellar debris, which falls back to the BH on eccentric orbits as a thin debris stream.
+      I use numerical simulations and (semi-)analytics to study the link between TDE emission and the underlying hydrodynamics.
+      TDE emission is powered by the circularization and accretion of bound stellar debris, which falls back to the SMBH on eccentric orbits as a thin debris stream.
       Circularization is driven by stream-stream collisions induced by relativistic apsidal precession
-      and, once a disk forms, interactions between the stream and the disk.
-      These processes are affected by ballistic dynamics, chemical processes (e.g. Hydrogen recombination),
-      relativistic nodal precession, and extreme vertical compression as the debris passes pericenter,
+      and interactions between the stream and the envelope that gradually builds up around the SMBH.
+      These processes are affected by ballistic dynamics, atomic physics (e.g. hydrogen recombination),
+      relativistic orbital dynamics, and extreme vertical compression as the debris passes pericenter,
       which produces a nozzle shock.
       """,
       r"""
       In [1], I perform one of the first simulations of debris disk formation in a realistic TDE using the GRMHD code H-AMR,
       although these simulations are limited to a small fraction of the peak fallback time.
-      In [2], I develop an idealized model to study the role of the nozzle shock in detail, 
-      including the effect of chemical processes and the implications for the stream self-intersection.
+      In [2], I develop an idealized model to study the nozzle shock in detail, 
+      including the effects of chemical processes and the implications for the stream self-intersection.
       In [3], we use analytic arguments and numerical experiments to highlight a numerical challenge in 3D TDE simulations;
       namely, that the converging in-plane velocity field in the post-nozzle region produces anomalous dissipation.
       In [4], I develop a model for circularization in which the system transitions from a limit cycle of strong self-intersections
-      to a continuous stream mixing and entrainment by an envelope formed from earlier fallback.
+      to a continuous stream destruction by stream-envelope interactions.
       """
     ]
   },
@@ -41,8 +41,8 @@ research = [
     "text": [
       r"""
       The JWST has opened a new frontier for empirical constraints on galaxy formation models at Cosmic Dawn (z>9), 
-      an epoch starting with the formation of the firststars and ending with the reionization of the intergalactic medium (IGM).
-      JWST has discovered a growing list of galaxies at Cosmic Dawn with high stellar masses >1e8 Msol and/or high SFRs >1 Msol/yr,
+      an epoch starting with the formation of the first stars and ending with the reionization of the intergalactic medium (IGM).
+      The JWST has discovered a growing list of galaxies at Cosmic Dawn with high stellar masses >1e8 Msol and/or high SFRs >1 Msol/yr,
       in tension with the expectations of standard galaxy formation models,
       and overmassive SMBHs relative to the local BH-stellar mass relation.
       I study the interplay between star formation, feedback, and BH growth in these unique environments,
@@ -80,7 +80,7 @@ research = [
       r"<h3>Optical Tweezer Arrays</h3>",
       r"""
       Optical tweezers are micrometer-sized optical traps obtained by tightly focusing a laser beam.
-      Optical techniques can diffract the beam into many spots, making it possible to form arrays of atoms in a variety of geometries.
+      By diffracting one laser beam into many beams, it's possible to form arrays of atoms in a variety of geometries.
       In such an array, the interactions between atoms can be controlled by inducing quantum tunneling between array sites or by placing atoms into high-energy Rydberg states.
       This property makes them great analog quantum simulators (AQS), i.e.
       a controllable quantum system that mimics a less experimentally feasible one via a direct mapping between their Hamiltonians.
@@ -127,22 +127,43 @@ research = [
 
 publications = [
       {
-      "id": "Andalman+2026c",
+      "id": "Andalman&Quataert2026",
       "year": 2026,
       "authors": "Z. L. Andalman & E. Quataert",
       "authors_long": "Z. L. Andalman & E. Quataert",
       "title": "Circularization by Limit Cycle and Stream Destruction in Tidal Disruption Events",
-      "tags": ["firstauthor", "tdes"],
-      "journal": "in prep",
+      "tags": ["firstauthor", "submitted", "tdes"],
+      "journal": "preprint",
       "link": None,
       "arxiv": None,
-      "pdf": None,
+      "pdf": "Andalman&Quataert2026.pdf",
       "data": None,
-      "fig": None,
+      "fig": "Andalman&Quataert2026.png",
       "data_description": None,
       "media_description": None,
-      "fig_caption": None,
-      "abstract": None
+      "fig_caption": r"""
+      Schematic diagram of key processes in TDE circularization. 
+      Repeated debris stream self-intersections modulate the fallback in a limit cycle (top left diagram). 
+      Each self-intersection launches a collision-induced outflow (CIO; red shape), building up a quasi-spherical envelope (purple oval). 
+      A portion of CIO falls towards the BH and produces secondary shocks (bottom left diagram), which occur at progressively larger radii as the envelope grows. 
+      As the envelope grows and the fallback weakens, the stream-envelope density contrast drops and the envelope starts to perturb the stream through shear-powered fluid instabilities (center right diagram) and hydrodynamic drag (bottom right diagram), which acts both parallel and perpendicular to the stream body. 
+      Eventually, these perturbations completely destroy the coherent stream before it reaches the intersection site (top right diagram). 
+      At yet later times, the fallback becomes sub-Eddington and any remaining material forms a viscously-spreading disk, which we do not model.
+      """,
+      "abstract": r"""
+      We present a model for circularization in tidal disruption events (TDEs), which arises by considering interactions between the TDE debris stream and the extended envelope that forms around the supermassive black hole (BH). 
+      Initially, self-intersection of the debris stream disrupts the outgoing stream and then resumes once the outgoing stream is replenished by fresh fallback, setting up a limit cycle. 
+      The intermittent self-intersections launch outflows that build up the envelope. 
+      As the stream-envelope density contrast decreases, shear-driven mixing and drag become stronger until the stream is destroyed before it can produce a self-intersection. 
+      We explore the implications of this two-stage model using analytic arguments informed by analogies to cloud-crushing and cold mode accretion and our own hydrodynamic simulations. 
+      Limit cycles may drive turbulence that supports the envelope alongside radiation pressure and produce early-time X-ray variability (e.g., AT2020ocn and AT2022lri). 
+      Soon after the envelope forms, it shocks the stream into pressure equilibrium, altering the nozzle dynamics near pericenter. 
+      Drag alters the stream's orbit and dissipates enough orbital energy to unbind envelope material. 
+      The transition time from the limit cycle to the stream destruction stage ranges from a fraction to several peak fallback times depending on the envelope model and mixing efficiency. 
+      Stream collisions eject material on a wide range of orbits, while mixing strips material from a coherent stream; 
+      the latter phase likely sets the initial properties of the late-time disks observed in TDE plateaus. 
+      We discuss further implications for circularization and the lack of Eddington plateaus in TDE light curves. Our work motivates future studies on the coupled stream-envelope dynamics, which are likely not resolved in global TDE simulations.
+      """
     },
     {
       "id": "Yao+2026",
@@ -199,9 +220,9 @@ publications = [
     "authors": "Z. L. Andalman, C. L. Fryer, C. J. Fontes, et al.",
     "authors_long": "Z. L. Andalman, C. L. Fryer, C. J. Fontes, M. R. Mumpower, & R. T. Wollaeger",
     "title": "Beta-Particle Transport and Thermalization in Kilonova Ejecta with Detailed Atomic Microphysics",
-    "tags": ["firstauthor", "kilonovae", "submitted"],
-    "journal": "preprint",
-    "link": None,
+    "tags": ["firstauthor", "kilonovae", "published", "submitted"],
+    "journal": "MNRAS",
+    "link": "https://academic.oup.com/mnras/article/554/2/stag2207/9090170",
     "arxiv": "https://arxiv.org/abs/2607.01228",
     "pdf": "Andalman+2026b.pdf",
     "data": "beta.zip",
@@ -247,9 +268,9 @@ publications = [
     "authors": "C. J. Nixon, E. R. Coughlin, & Z. L. Andalman",
     "authors_long": "C. J. Nixon, E. R. Coughlin, & Z. L. Andalman",
     "title": "On the Origin of Anomalous Dissipation in Simulations of Tidal Disruption Events",
-    "tags": ["submitted", "tdes"],
-    "journal": "preprint",
-    "link": None,
+    "tags": ["published", "submitted", "tdes"],
+    "journal": "ApJ",
+    "link": "https://iopscience.iop.org/article/10.3847/1538-4357/aeaa55",
     "arxiv": "https://arxiv.org/abs/2605.20327",
     "pdf": "Nixon+2026.pdf",
     "data": None,
