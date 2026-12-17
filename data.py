@@ -135,7 +135,7 @@ publications = [
       "tags": ["firstauthor", "submitted", "tdes"],
       "journal": "preprint",
       "link": None,
-      "arxiv": None,
+      "arxiv": "https://arxiv.org/abs/2612.25652",
       "pdf": "Andalman&Quataert2026.pdf",
       "data": None,
       "fig": "Andalman&Quataert2026.png",
